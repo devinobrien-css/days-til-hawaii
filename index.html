@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0b1f2a" />
+  <title>Days Until Hawaii</title>
+  <meta name="description" content="Counting down to the islands." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Playfair+Display:wght@400;500;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌺</text></svg>" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Full-bleed photo backdrop -->
+  <div class="backdrop" aria-hidden="true">
+    <div class="slide" data-slide="0"></div>
+    <div class="slide" data-slide="1"></div>
+    <div class="slide" data-slide="2"></div>
+    <div class="slide" data-slide="3"></div>
+    <div class="slide" data-slide="4"></div>
+  </div>
+  <div class="scrim" aria-hidden="true"></div>
+
+  <!-- ===== Hero ===== -->
+  <main class="content">
+    <header class="hero">
+      <p class="eyebrow">Counting down to the islands</p>
+      <h1 class="wordmark">Hawaiʻi</h1>
+      <div class="rule" aria-hidden="true"></div>
+    </header>
+
+    <section class="countdown" aria-label="Countdown to Hawaii">
+      <div class="unit"><span class="value" id="days">--</span><span class="label">Days</span></div>
+      <span class="sep" aria-hidden="true">:</span>
+      <div class="unit"><span class="value" id="hours">--</span><span class="label">Hours</span></div>
+      <span class="sep" aria-hidden="true">:</span>
+      <div class="unit"><span class="value" id="minutes">--</span><span class="label">Minutes</span></div>
+      <span class="sep" aria-hidden="true">:</span>
+      <div class="unit"><span class="value" id="seconds">--</span><span class="label">Seconds</span></div>
+    </section>
+
+    <section class="progress-wrap" aria-label="Trip progress">
+      <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+      <p class="progress-text" id="progressText"></p>
+    </section>
+
+    <p class="tagline" id="tagline"></p>
+
+    <footer class="footer"><span class="depart">Departing <strong id="departDate">August 8</strong></span></footer>
+
+    <a class="scroll-cue" href="#explore" aria-label="Scroll down">
+      <span>Explore</span>
+      <span class="chevron" aria-hidden="true"></span>
+    </a>
+  </main>
+
+  <!-- ===== Scrollable panels ===== -->
+  <div class="panels" id="explore">
+
+    <!-- Island facts -->
+    <section class="panel">
+      <p class="panel-eyebrow">Island lore</p>
+      <h2 class="panel-title">Did you know?</h2>
+      <p class="fact" id="fact"></p>
+      <button class="btn" id="factBtn">Another</button>
+    </section>
+
+    <!-- Anticipation meter -->
+    <section class="panel">
+      <p class="panel-eyebrow">The countdown feeling</p>
+      <h2 class="panel-title">Anticipation</h2>
+      <div class="meter"><div class="meter-fill" id="meterFill"></div></div>
+      <p class="meter-label" id="meterLabel">Tap to raise the anticipation.</p>
+      <button class="btn" id="meterBtn">Raise it</button>
+    </section>
+
+    <!-- Beach memes -->
+    <section class="panel">
+      <p class="panel-eyebrow">Certified beach mood</p>
+      <h2 class="panel-title">Beach memes</h2>
+      <div class="meme-frame"><img id="memeImg" alt="Beach meme" /></div>
+      <div><button class="btn" id="memeBtn">Another one</button></div>
+      <p class="meme-note">Memes are AI-generated for fun and may not reflect real people or events.</p>
+    </section>
+
+    <!-- Packing list -->
+    <section class="panel">
+      <p class="panel-eyebrow">Before we go</p>
+      <h2 class="panel-title">The packing list</h2>
+      <div class="checklist" id="checklist"></div>
+      <p class="pack-progress" id="packProgress"></p>
+    </section>
+
+    <!-- Postcards / gallery -->
+    <section class="panel panel-wide">
+      <p class="panel-eyebrow">A preview of paradise</p>
+      <h2 class="panel-title">Postcards</h2>
+      <div class="gallery" id="gallery"></div>
+    </section>
+
+    <footer class="credits">
+      <p>Made with aloha for our trip · Photography via Unsplash</p>
+    </footer>
+  </div>
+
+  <!-- Photo caption (hero only) -->
+  <p class="caption" id="caption" aria-hidden="true"></p>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" hidden><img id="lightboxImg" alt="Hawaii" /></div>
+
+  <!-- Arrival overlay -->
+  <div class="celebrate" id="celebrate" hidden>
+    <div class="celebrate-inner">
+      <p class="eyebrow">Welcome to</p>
+      <h2>Paradise</h2>
+      <p class="celebrate-sub">The wait is over. Enjoy every sunset.</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
