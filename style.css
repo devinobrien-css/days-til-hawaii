@@ -166,7 +166,6 @@ body {
 }
 .tagline.swap { opacity: 0; transform: translateY(8px); }
 
-.content { min-height: 100vh; }
 .footer { animation: rise 2s cubic-bezier(.2,.7,.2,1) both; }
 .depart {
   font-family: var(--sans);
@@ -296,8 +295,10 @@ body {
 
 /* Beach memes */
 .meme-frame {
-  display: inline-block;
-  max-width: min(400px, 84vw);
+  display: block;
+  width: min(400px, 88vw);
+  max-width: 100%;
+  margin: 0 auto;
   min-height: 200px;
   border-radius: 10px;
   overflow: hidden;
