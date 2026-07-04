@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <!-- Renders the 1200x630 social preview image (preview.png).
+       Open this file, screenshot the .card at 1200x630, save as preview.png. -->
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,400&family=Playfair+Display:wght@500;600&family=Inter:wght@400&display=swap" rel="stylesheet" />
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { background: #06121a; }
+    .card {
+      position: relative;
+      width: 1200px; height: 630px;
+      overflow: hidden;
+      display: flex; flex-direction: column;
+      align-items: center; justify-content: center;
+      text-align: center;
+      font-family: "Inter", sans-serif;
+      color: #f6f1e7;
+    }
+    .card .bg {
+      position: absolute; inset: 0;
+      background: url("https://images.unsplash.com/photo-1542259009477-d625272157b7?auto=format&fit=crop&w=1600&q=85") center/cover;
+      transform: scale(1.05);
+    }
+    .card .scrim {
+      position: absolute; inset: 0;
+      background:
+        radial-gradient(120% 100% at 50% 40%, rgba(6,18,26,0.15), rgba(6,18,26,0.7)),
+        linear-gradient(180deg, rgba(6,18,26,0.5), rgba(6,18,26,0.35) 45%, rgba(6,18,26,0.8));
+    }
+    .card .inner { position: relative; z-index: 2; }
+    .eyebrow {
+      letter-spacing: 0.42em; text-transform: uppercase;
+      font-size: 22px; color: rgba(246,241,231,0.82); padding-left: 0.42em;
+    }
+    .title {
+      font-family: "Playfair Display", serif; font-weight: 600;
+      font-size: 132px; line-height: 1; margin: 18px 0 4px;
+      text-shadow: 0 10px 44px rgba(0,0,0,0.5);
+    }
+    .rule { width: 70px; height: 2px; margin: 26px auto;
+      background: linear-gradient(90deg, transparent, #e7c68a, transparent); }
+    .sub {
+      font-family: "Cormorant Garamond", serif; font-style: italic; font-weight: 400;
+      font-size: 40px; color: #f6f1e7;
+    }
+    .depart {
+      margin-top: 30px; letter-spacing: 0.2em; text-transform: uppercase;
+      font-size: 22px; color: rgba(246,241,231,0.8);
+    }
+    .depart b { color: #e7c68a; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="bg"></div>
+    <div class="scrim"></div>
+    <div class="inner">
+      <div class="eyebrow">Counting down to the islands</div>
+      <div class="title">Days Until Hawaiʻi</div>
+      <div class="rule"></div>
+      <div class="sub">Salt air, still water, slow mornings.</div>
+      <div class="depart">Departing <b>August 8</b></div>
+    </div>
+  </div>
+</body>
+</html>
